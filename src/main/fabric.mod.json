@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "ia_camera_follow",
+  "version": "${version}",
+  "name": "Immersive Aircraft Camera Follow",
+  "description": "Optional vehicle-follow camera rotation for Immersive Aircraft vehicles and vanilla boats.",
+  "authors": ["YourName"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.example.iacamerafollow.CameraFollowClient"],
+    "modmenu": ["dev.example.iacamerafollow.integration.ModMenuIntegration"]
+  },
+  "mixins": [
+    "ia_camera_follow.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "modmenu": ">=17.0.0",
+    "cloth-config": ">=21.11.0"
+  }
+}
